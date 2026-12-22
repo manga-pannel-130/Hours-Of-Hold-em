@@ -1,0 +1,1 @@
+{"name":"hours-of-holdem","productName":"Hours Of Holdem","version":"0.1.0","private":true,"main":"main.cjs","devDependencies":{"@electron/packager":"20.3.1","electron":"45.8.2"},"scripts":{"build":"node build.mjs"}}
