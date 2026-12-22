@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270">
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#fff8c8"/><stop offset=".55" stop-color="#ffcd68"/><stop offset="1" stop-color="#ce792c"/></linearGradient></defs>
+<path fill="#211012" stroke="#ecac4a" stroke-width="7" d="M30 65L400 40 500 10 600 40 970 65 945 124 968 198 600 223 500 258 400 223 32 198 55 124Z"/>
+<path fill="#0d3834" stroke="#bc7330" stroke-width="3" d="M60 78L500 44 940 78 925 130 940 184 500 218 60 184 75 130Z"/>
+<text x="500" y="175" text-anchor="middle" font-family="Liberation Serif" font-weight="bold" font-size="143" stroke="#271011" stroke-width="10" paint-order="stroke" fill="url(#g)">PokerMaster</text>
+<path fill="#ffc764" d="M500 18l18 23-18 23-18-23zM500 207l16 19-16 19-16-19z"/>
+</svg>

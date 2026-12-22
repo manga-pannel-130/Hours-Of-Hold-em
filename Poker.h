@@ -21,10 +21,10 @@ class Cards {
       shape = b;
       return "";
     }
-    int getVal() {
+    int getVal() const {
       return val;
     }
-    string getShape() {
+    string getShape() const {
       return shape;
     }
 
